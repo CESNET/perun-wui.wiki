@@ -1,5 +1,3 @@
-## Perun WUI ##
-
 Projekt se skládá z modulů, které představují jednotlivé aplikace. Všechny pak závisí na modulu ``perun-wui-core``, který poskytuje společnou funkcionalitu.
  
 #### perun-wui-core ####
