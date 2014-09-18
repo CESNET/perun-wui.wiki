@@ -9,6 +9,7 @@
   - [ ] Možná namyslet loader pro stránky, když čekají na data (otevřeny přes URL).
 - [ ] Namyslet include vlastních CSS stylů.
 - [ ] Vytvořit obecný GUILoader, který získá PerunPrincipal a Configuration, vypíše chyby pokud jsou, volitelně pustí dál, když user == null / !=null / isServiceUser(). Bude přebírat asi JsonEvent událost pro definici co chce člověk dělat dál.
+- [ ] Udělat vlastního správce localStorage a vyčítat z něj konfiguraci (showIds,styl,...).
 
 #### DataGrid ####
 
