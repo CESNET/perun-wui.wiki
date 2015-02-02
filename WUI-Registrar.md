@@ -3,7 +3,7 @@
 ### Obecně ###
 
 - [x] Dynamické přepínání jazyka bez refreshe aplikace.
-  - [ ] Bereme zpět, nechceme to dynamicky, použijí se funkce GWT.
+  - [x] Bereme zpět, nechceme to dynamicky, použijí se funkce GWT.
 - [x] Vše se vyhodnotí v registraru, do GUI se už vrátí jen mapa důležitých objektů včetně formluáře.
   - [ ] Dořešit lepší zobrazení chyb, přechody mezi přihláškami a redirecty ven.
 - [ ] Zobrazovat podané přihlášky a jejich detaily.
