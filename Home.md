@@ -6,6 +6,7 @@ This project consist of modules, which are considered as separated apps. They al
 
 Base module, which provides required infrastructure to other modules like model object definitions, client side of Peruns API, classes with helping methods, authorization, session information and custom widgets with modified design and functionality.
 
+* [[Perun Client API]]
 * [[TODO|WUI Core]]
 
 #### perun-wui-admin ####
