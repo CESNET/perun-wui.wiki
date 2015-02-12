@@ -1,10 +1,10 @@
 # Perun WUI #
 
-Projekt se skládá z modulů, které představují jednotlivé aplikace. Všechny pak závisí na modulu ``perun-wui-core``, který poskytuje společnou funkcionalitu.
+This project consist of modules, which are considered as separated apps. They all depends on module ``perun-wui-core``, which provides base functionality related to Perun.
  
 #### perun-wui-core ####
 
-Základní modul, který ostatním aplikacím poskytuje předpřipravené definice objektů, klientské rozhraní pro komunikaci se serverem Peruna, třídy s pomocnými metodami, autorizaci, session, definice nových widgetů (UI prvků rozhraní) s upravenou funkcionalitou (tabulky,buňky,tlačítka,...).
+Base module, which provides required infrastructure to other modules like model object definitions, client side of Peruns API, classes with helping methods, authorization, session information and custom widgets with modified design and functionality.
 
 * [[TODO|WUI Core]]
 
