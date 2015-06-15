@@ -11,7 +11,7 @@ Base module, which provides required infrastructure to other modules like model 
 
 #### perun-wui-admin ####
 
-Hlavní administrativní rozhraní pro systém Perun, které používají VO/group/facility manažeři pro správu své organizace/skupiny/strojů. Rozhraní slouží i hlavním adminiostátorům Peruna.
+Main administrative interface to Perun, which is used to manage virtual organizations, groups, users, resources and their services.
 
 * [[TODO|WUI Admin]]
 
@@ -21,12 +21,12 @@ Is an application used for joining different user identities (represented by dif
 
 #### perun-wui-cabinet ####
 
-Aplikace určená k vykazování vydaných publikací s poděkování poskytovatelům výpočetních zdrojů. Uživatelé s publikacemi mohou být zvýhodněni při přístupu k dalším výpočetním zdrojům daného poskytovatele.
+An application used to report published research papers and publications which include acknowledgement to resource providers, which can then give users benefits (priority in computational queues, bigger data quotas etc.).
 
 * [[TODO|WUI Cabinet]]
 
 #### perun-wui-registrar ####
 
-Registrar je aplikace sloužící uživatelům k podávání přihlášek (prodlužování členství) do virtuálních organizací a skupin.
+This application allows users to register or extend membership in virtual organizations or groups. It is used to gather personal or technical data about user required by administrators and resource providers. It's meant to be most user friendly app of all, supports multiple authentication, different devices, highly configurable registration form with sane defaults. 
 
 * [[TODO|WUI Registrar]]
