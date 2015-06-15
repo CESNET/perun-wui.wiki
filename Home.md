@@ -15,6 +15,10 @@ Hlavní administrativní rozhraní pro systém Perun, které používají VO/gro
 
 * [[TODO|WUI Admin]]
 
+#### perun-wui-consolidator ####
+
+Is an application used for joining different user identities (represented by different authentication systems) into single user account in Perun. It supports federated identity (IdP / SAML), kerberos, certificate and social identity (Google/Facebook/...) using proxy IdP (fed identity). In conjuction with perun-wui-registrar it can also join anonymous identity used on registration form.
+
 #### perun-wui-cabinet ####
 
 Aplikace určená k vykazování vydaných publikací s poděkování poskytovatelům výpočetních zdrojů. Uživatelé s publikacemi mohou být zvýhodněni při přístupu k dalším výpočetním zdrojům daného poskytovatele.
