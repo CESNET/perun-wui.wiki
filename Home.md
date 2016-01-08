@@ -1,6 +1,15 @@
 # Perun WUI #
 
 This project consist of modules, which are considered as separated apps. They all depends on module ``perun-wui-core``, which provides base functionality related to Perun.
+
+* perun-wui-core
+* perun-wui-profile
+* perun-wui-registrar
+* perun-wui-consolidator
+* perun-wui-wayf
+* perun-wui-admin
+
+* [[Brading apps]]
  
 #### perun-wui-core ####
 
