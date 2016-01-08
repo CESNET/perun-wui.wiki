@@ -1,5 +1,3 @@
-# Perun WUI #
-
 This project consist of modules, which are considered as separated apps. They all depends on module ``perun-wui-core``, which provides base functionality related to Perun.
 
 #### Project structure and apps purpose ####
