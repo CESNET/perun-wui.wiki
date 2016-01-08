@@ -13,3 +13,9 @@
 * [[Build and deploy]]
 * [[Branding apps]]
 * [[URL handling]]
+
+#### Links ####
+
+* [GWT](http://www.gwtproject.org/doc/latest/DevGuide.html)
+* [GWT Bootstrap 3](http://gwtbootstrap3.github.io/gwtbootstrap3-demo/)
+* [GWTP](http://dev.arcbees.com/gwtp/)
