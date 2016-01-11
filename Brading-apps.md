@@ -22,6 +22,7 @@ var $perun_config =
   "attributesForMemberTables" : "urn,urn2", // list of attr URNs to retrieve with members 
   "attributesForUserTables" : "urn,urn2", // list of attr URNs to retrieve with users
   "namespacesForPreferredGroupNames" : "namespace,namespace2", // list of namespaces for unix groups
+  "supportedPasswordNamespaces" : "namespace,namespace2", // namespaces supported for pwd reset
   "brand:logo:[lang]" : "base64 encoded image", // brand logo, "en" lang version must be defined
   "brand:name:[lang]" : "My Brand", // brand name which can be used in text / headings,  "en" lang version must be defined
   "brand:supportMail:[lang]" : "some@mail.com", // support mail for lang, "en" lang version must be defined
@@ -34,6 +35,8 @@ var $perun_config =
   "wayf:spLogoutUrl" : "", //
   "wayf:feedUrl" : "", //
   "wayf:cert:hosts" : "", //
+  "language:supported" : "cs,en", // supported languages on perun instance
+  "language:flags:[lang]" : "base64 encoded flag image", // flags for languages
  }
 ```
 
