@@ -21,7 +21,8 @@ All branding must be stored locally on HTML page as a javascript variable `$peru
 
 ```javascript
 var $perun_config = {
-  // format is "propertyName.scope" : "value"   // ALL VALUES MUST BE ONLY STRINGS !!!
+   // format is "propertyName.scope" : "value"   
+   // ALL VALUES MUST BE ONLY STRINGS !!!
 
    // you mostly provide following (when not set, Perun default is used):
 
