@@ -21,7 +21,7 @@ All branding must be stored locally on HTML page as a javascript variable `$peru
 
 ```javascript
 var $perun_config = {
-  // format is "propertyName.scope" : "value"   
+  // format is "propertyName.scope" : "value"   // ALL VALUES MUST BE ONLY STRINGS !!!
 
    // you mostly provide following (when not set, Perun default is used):
 
@@ -30,9 +30,13 @@ var $perun_config = {
   "brand.supportMail.[lang]" : "some@mail.com", // support mail for lang
   "brand.supportPhone.[lang]" : "some phone number", // support phone for lang
 
+  "header.disabled" : "false",  // disable generic header
+  "footer.disabled" : "true",   // disable generic footer
+
   // supported native languages (other than "en", which is default )
   "language.supported" : "cs",
   "language.flags.[lang]" : "base64 encoded flag image", 
+  "language.switch.disabled" : "false",
 
   // You can use our RequestTracking system, for users bug reports
   "rt.defaultQueue" : "someName",       // default queue for bug reporting
@@ -50,13 +54,13 @@ var $perun_config = {
   "perunInstanceName" : "My Perun", // name of perun instance for tech. report and backup for missing brand name
   "isDevel" : false, // if this instance is "devel"
   "membersGroupName" : "members", // which group names has special meaning
-  "wayf:groups" : { wayf config object }, // option groups for WAYF
-  "wayf:spDsUrl" : "",
-  "wayf:spLogoutUrl" : "",
-  "wayf:feedUrl" : "",
-  "wayf:cert:hosts" : "",
+  "wayf.groups" : { wayf config object }, // option groups for WAYF
+  "wayf.spDsUrl" : "",
+  "wayf.spLogoutUrl" : "",
+  "wayf.feedUrl" : "",
+  "wayf.cert.hosts" : "",
 
-  // TODO - aplication plugs, custom header, footer
+  // TODO - aplication plugs
 
  }
 ```
