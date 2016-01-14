@@ -20,7 +20,7 @@ Every app is loaded into specified DIV on a HTML page. You can provide own HTML 
 All branding must be stored locally on HTML page as a javascript variable `$perun_config`. Configuration is stored like this:
 
 ```javascript
-var $perun_config = {
+$perun_config = {
    // format is "propertyName.scope" : "value"   
    // ALL VALUES MUST BE ONLY STRINGS !!!
 
