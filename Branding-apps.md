@@ -59,6 +59,7 @@ $perun_config = {
   "wayf.spDsUrl" : "",
   "wayf.spLogoutUrl" : "",
   "wayf.feedUrl" : "",
+  "wayf.feedImagesUrl" : "",
   "wayf.cert.hosts" : "",
 
   // TODO - aplication plugs
